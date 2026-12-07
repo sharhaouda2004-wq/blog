@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A semantic HTML blog article on building accessible and well-structured web pages.">
+    <title>Semantic HTML Blog Article</title>
+</head>
+<body>
+
+    <!-- TODO 1 & 2: Page Header with Navigation -->
+    <header>
+        <h1>Web Craft Blog</h1>
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Articles</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- TODO 3, 4 & 6: Main Content with Article -->
+    <main>
+        <article>
+            <header>
+                <h2>Building Clean Pages with Semantic HTML</h2>
+                <p>
+                    By <strong>Sharha Ouda</strong> |
+                    <time datetime="2026-12-05">December 5, 2026</time>
+                </p>
+            </header>
+
+            <p>
+                Semantic HTML structures web pages using elements that clearly describe their role and meaning,
+                such as header, nav, main, article, aside, and footer, instead of relying on generic containers.
+            </p>
+
+            <h3>Benefits of Semantic Structure</h3>
+            <p>
+                Using meaningful tags makes your markup easier to read, improves accessibility for screen readers,
+                and helps search engines understand the hierarchy of your content.
+            </p>
+
+            <!-- TODO 4: Figure with Image -->
+            <figure>
+                <img src="https://placehold.co/600x300/png?text=Semantic+HTML+Layout" alt="Diagram illustrating semantic sections of a blog page" width="600">
+                <figcaption>Visual layout of a semantic HTML page with header, main article, sidebar, and footer.</figcaption>
+            </figure>
+
+            <!-- TODO 6: Embedded YouTube Video -->
+            <section>
+                <h3>Video Tutorial</h3>
+                <iframe width="560"
+                        height="315"
+                        src="https://www.youtube.com/embed/kUMe1FH4CHE"
+                        title="HTML Semantic Elements Tutorial"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                </iframe>
+            </section>
+        </article>
+    </main>
+
+    <!-- TODO 5: Sidebar -->
+    <aside>
+        <section>
+            <h3>Related Articles</h3>
+            <ul>
+                <li><a href="#">CSS Grid and Flexbox Basics</a></li>
+                <li><a href="#">Writing Accessible HTML Forms</a></li>
+                <li><a href="#">Responsive Design Essentials</a></li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>About the Author</h3>
+            <p>
+                Information systems student interested in structured web development, clean front-end code, and usability.
+            </p>
+        </section>
+    </aside>
+
+    <!-- TODO 7: Page Footer -->
+    <footer>
+        <address>
+            Contact: <a href="mailto:sharhaouda2004@gmil.com">sharhaouda2004@gmil.com</a>
+        </address>
+        <p>&copy; 2026 Web Craft Blog. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
